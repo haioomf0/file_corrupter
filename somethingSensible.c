@@ -1,4 +1,4 @@
-/* 2025 by ash09wb */
+
 
 #include <inttypes.h>
 #include <stdio.h>
